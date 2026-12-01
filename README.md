@@ -43,6 +43,6 @@ APK release checksums apply to the APK files published in [Tomotoru Builds][rele
 [tools]: https://github.com/bringbacktomotoru/tools
 [local-server]: https://github.com/bringbacktomotoru/tools#run-tomoserver-locally
 [reproducibility]: https://github.com/bringbacktomotoru/tools#apk-releases-and-reproducibility
-[installing]: https://github.com/bringbacktomotoru/game/wiki/Installing-APKs
+[installing]: https://github.com/bringbacktomotoru/builds#android-installation-warnings
 [offline]: https://github.com/bringbacktomotoru/offline
 [server]: https://github.com/bringbacktomotoru/server
